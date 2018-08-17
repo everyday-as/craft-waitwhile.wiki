@@ -13,4 +13,4 @@ The variables below simply return the exact same as the Waitwhile API does. Curr
 
 ### Twig Extension
 
-We've added a twig filter for ease of use with the business hours. Simply use the filter `waitwhile_unix_ms_to_human` to convert the unix ms timestamp to a `HH:mm` format.
+We've added some twig filters for ease of use with the business hours and estimated wait time. Simply use the filter `waitwhile_unix_ms_to_human` to convert the unix ms timestamp to a `HH:mm` format, or `waitwhile_unix_ms_to_minutes` to convert the unix ms timestamp to minutes.
