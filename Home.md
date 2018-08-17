@@ -3,6 +3,6 @@
 ### Basic
 [Installation](https://github.com/Everyday-AS/craft-waitwhile/wiki/Installation)
 
-[Settings]()
+[Settings](https://github.com/Everyday-AS/craft-waitwhile/wiki/Settings)
 
-[Basic Usage]()
+[Basic Usage](https://github.com/Everyday-AS/craft-waitwhile/wiki/Usage)
