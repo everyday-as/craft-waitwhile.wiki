@@ -1,8 +1,8 @@
 # Welcome to the craft-waitwhile wiki!
 
 ### Basic
-![Installation](https://github.com/Everyday-AS/craft-waitwhile/wiki/Installation)
+[Installation](https://github.com/Everyday-AS/craft-waitwhile/wiki/Installation)
 
-![Settings]()
+[Settings]()
 
-![Basic Usage]()
+[Basic Usage]()
