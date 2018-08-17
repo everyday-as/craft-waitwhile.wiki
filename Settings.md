@@ -1,0 +1,1 @@
+Currently there are only two settings you need to fill out. Your Waitwhile API Key can be retrieved from your Waitwhile Integrations page. The waitlist ID is the ID of the waitlist you have created in Waitwhile. If you haven't created one, now is the time to do so
