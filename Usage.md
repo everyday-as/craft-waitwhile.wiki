@@ -19,8 +19,12 @@ We've added some twig filters for ease of use with the business hours and estima
 
 #### everyday-waitwhile/queue
 
-This option requires a name input (string), but also accepts phone (string), email (string) and notes (string) inputs. This creates a queue entry for Waitwhile
+This creates a queue entry for Waitwhile
+
+This option requires a `name` input, but also accepts `phone`, `email` and `notes` inputs.
+
+Additionally you can define a `country_code` input field for the default phone number country code if the user fails to supply one.
 
 #### everyday-waitwhile/booking
 
-This option requires a name input (string), duration input (unix ms) and time input (unix ms). It also accepts a phone (string), email (string) and notes (string) input.
+This option requires a `name` input, `duration` input (unix ms) and `time` input (unix ms). It also accepts a `phone`, `email` and `notes` input.
