@@ -10,8 +10,9 @@ The variables below simply return the exact same as the Waitwhile API does. Curr
 | craft.waitwhile.getAllWaitlists  | [List all waitlists](https://api.waitwhile.com/docs/#tag-Waitlists)  | Get all available waitlists  |
 | craft.waitwhile.getWaitlistStatus  | [Waitlist waitlist status](https://api.waitwhile.com/docs/#tag-Waitlists)  | Gets the waitlist status  |
 | craft.waitwhile.getWaitingGuests  | [List all waiting guests](https://api.waitwhile.com/docs/#tag-Guests)  | Fetches all guests in the queue  |
-| craft.waitwhile.getResources  | - | Fetches all resources  |
-| craft.waitwhile.getBookingsFrom(int64)  | - | Get all booked times after certain unix ms timestamp |
+| craft.waitwhile.getResources  | [List resources](https://api.waitwhile.com/docs/#tag-Resources) | Fetches all resources  |
+| craft.waitwhile.getBookings | [List bookings](https://api.waitwhile.com/docs/#tag-Bookings) | Gets all bookings |
+| craft.waitwhile.getBookingsFrom(int64)  | Same as getBookings but only after specific time | Get all booked times after certain unix ms timestamp |
 | craft.waitwhile.getBookingTimesForDay(string $date)  | - | Get a list of available booking times for a certain day |
 | craft.waitwhile.unix_ms_to_human(string) | - | Same as equivalent twig filter |
 | craft.waitwhile.unix_ms_to_minutes(string) | - | Same as equivalent twig filter |
