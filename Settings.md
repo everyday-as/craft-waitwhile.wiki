@@ -1,1 +1,3 @@
-Currently there are only two settings you need to fill out. Your `Waitwhile API Key` can be retrieved from your Waitwhile Integrations page. The `waitlist ID` is the ID of the waitlist you have created in Waitwhile. If you haven't created one, now is the time to do so
+Currently there are three settings you need to fill out. Your `Waitwhile API Key` can be retrieved from your Waitwhile Integrations page. The `waitlist ID` is the ID of the waitlist you have created in Waitwhile. If you haven't created one, now is the time to do so.
+
+You also need to define the `Booking length`. I left it at a default of 20 minutes but it should match your setup in Waitwhile. This needs to be defined because Waitwhile does not have an option for this.
