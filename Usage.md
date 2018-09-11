@@ -45,6 +45,10 @@ Additionally you can define a `country_code` input field for the default phone n
 
 This option requires a `name` input, `duration` input (unix ms) and `time` input (unix ms). It also accepts a `phone`, `email` and `notes` input.
 
+#### Getting the response of an action
+
+In twig after you have just submitted an action, you can use the `craft.waitwhile.getSession` variable to read the previous response.
+
 ### Other routes
 
 #### everyday-waitwhile/booking/times
