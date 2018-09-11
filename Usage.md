@@ -55,4 +55,4 @@ This option requires a `date` in whatever format that PHP DateTime can parse of 
   ]
 }
 ```
-`start_real_unix_ms` is what you would want to pass to the `everyday-waitwhile/booking` action as the `time` and `duration` would be passed as the duration. start_real_unix_ms is the unix ms time since Unix epoch, start_unix_ms is ithe unix ms time since the start of the current day. 
+`start_real_unix_ms` is what you would want to pass to the `everyday-waitwhile/booking` action as the `time` and `duration` would be passed as the duration. start_real_unix_ms is the unix ms time since Unix epoch, start_unix_ms is the unix ms time since the start of the current day. 
