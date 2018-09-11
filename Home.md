@@ -5,4 +5,6 @@
 
 [Settings](https://github.com/Everyday-AS/craft-waitwhile/wiki/Settings)
 
-[Basic Usage](https://github.com/Everyday-AS/craft-waitwhile/wiki/Usage)
+[Usage](https://github.com/Everyday-AS/craft-waitwhile/wiki/Usage)
+
+[Debugging FAQ](https://github.com/Everyday-AS/craft-waitwhile/wiki/Debugging-FAQ)
