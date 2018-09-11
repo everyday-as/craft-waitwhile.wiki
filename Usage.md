@@ -1,16 +1,16 @@
 # Table of contents
 
-* [Twig variables]()
-* [Twig extension]()
-* [Actions]()
-* [Other routes](#Other-routes)
+* [Twig methods](#twig-methods)
+* [Twig extension](#twig-extension)
+* [Actions](#actions)
+* [Other routes](#other-routes)
 
 
 ---
 
 After you've configured the settings you are ready to use this plugin. It's used through the global `craft` variable in twig. We have made it really easy and logical to use. The table below explains how it works:
 
-### Twig variables
+### Twig methods
 
 The variables below simply return the exact same as the Waitwhile API does. Currently this uses the v1 API for Waitwhile.
 
