@@ -4,12 +4,17 @@ After you've configured the settings you are ready to use this plugin. It's used
 
 The variables below simply return the exact same as the Waitwhile API does. Currently this uses the v1 API for Waitwhile.
 
-| Variable  | API Reference | Implemented |
+| Method  | API Reference  | Description  |
 | ------------- | ------------- | ------------- |
-| craft.waitwhile.getWaitlist  | [Retrieve a waitlist](https://api.waitwhile.com/docs/#tag-Waitlists)  | Yes  |
-| craft.waitwhile.getAllWaitlists  | [List all waitlists](https://api.waitwhile.com/docs/#tag-Waitlists)  | Yes  |
-| craft.waitwhile.getWaitlistStatus  | [Waitlist waitlist status](https://api.waitwhile.com/docs/#tag-Waitlists)  | Yes  |
-| craft.waitwhile.getWaitingGuests  | [List all waiting guests](https://api.waitwhile.com/docs/#tag-Guests)  | Yes  |
+| craft.waitwhile.getWaitlist  | [Retrieve a waitlist](https://api.waitwhile.com/docs/#tag-Waitlists)  | Retrieve the default waitlist  |
+| craft.waitwhile.getAllWaitlists  | [List all waitlists](https://api.waitwhile.com/docs/#tag-Waitlists)  | Get all available waitlists  |
+| craft.waitwhile.getWaitlistStatus  | [Waitlist waitlist status](https://api.waitwhile.com/docs/#tag-Waitlists)  | Gets the waitlist status  |
+| craft.waitwhile.getWaitingGuests  | [List all waiting guests](https://api.waitwhile.com/docs/#tag-Guests)  | Fetches all guests in the queue  |
+| craft.waitwhile.getResources  | - | Fetches all resources  |
+| craft.waitwhile.getBookingsFrom(int64)  | - | Get all booked times after certain unix ms timestamp |
+| craft.waitwhile.getBookingTimesForDay(string $date)  | - | Get a list of available booking times for a certain day |
+| craft.waitwhile.unix_ms_to_human(string) | - | Same as equivalent twig filter |
+| craft.waitwhile.unix_ms_to_minutes(string) | - | Same as equivalent twig filter |
 
 ### Twig Extension
 
