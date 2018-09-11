@@ -28,3 +28,25 @@ Additionally you can define a `country_code` input field for the default phone n
 #### everyday-waitwhile/booking
 
 This option requires a `name` input, `duration` input (unix ms) and `time` input (unix ms). It also accepts a `phone`, `email` and `notes` input.
+
+
+#### everyday-waitwhile/booking/times
+
+This option requires a `date` in whatever format that PHP DateTime can parse of the current day. It then returns a json object in the following format:
+
+```
+{
+  "isOpen": boolean,
+  "times": [
+    "hh:mm": {
+      'start': 'hh:mm',
+      'start_unix_ms': 'int64',
+      'start_real_unix_ms': 'int64',
+      'duration': 'int64',
+      'available': boolean
+    }
+    ...
+  ]
+}
+```
+`start_real_unix_ms` is what you would want to pass to the `everyday-waitwhile/booking` action as the `time` and `duration` would be passed as the duration. start_real_unix_ms is the unix ms time since Unix epoch, start_unix_ms is ithe unix ms time since the start of the current day. 
